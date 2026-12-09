@@ -221,7 +221,7 @@ class _HomeScreenState extends State<HomeScreen> {
         crossAxisCount: 3,
         crossAxisSpacing: 10,
         mainAxisSpacing: 10,
-        childAspectRatio: 1.15,
+        childAspectRatio: 1.02,
       ),
       itemCount: LevelData.totalCampaignLevels,
       itemBuilder: (context, index) {
@@ -233,7 +233,7 @@ class _HomeScreenState extends State<HomeScreen> {
           onTap: unlocked ? () => _openGame(level: levelNum) : null,
           borderRadius: BorderRadius.circular(14),
           child: Container(
-            padding: const EdgeInsets.all(10),
+            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
             decoration: BoxDecoration(
               color: unlocked
                   ? const Color(0xFF111C33)
