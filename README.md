@@ -38,21 +38,6 @@ Al activar el Pulso EMP mediante el giroscopio (o el botón **EMP**), se emite u
 
 ---
 
-## Arquitectura de la Solución
-
-El proyecto sigue una arquitectura modular que desacopla sensores, persistencia, física 2D, estado de partida y renderizado a 60 FPS con `CustomPainter`:
-
-```mermaid
-flowchart TD
-    UI[HomeScreen y GameScreen] --> GC[GameController - ChangeNotifier + Ticker 60FPS]
-    SS[SensorService: Acelerómetro + Giroscopio] -->|Inclinación calibrada y pulso EMP| GC
-    VJ[VirtualJoystick y Botón EMP] -->|Entrada alternativa navegador/táctil| GC
-    GC --> PE[PhysicsEngine: Física 2D, colisiones y gravedad]
-    GC --> LD[LevelData: 5 Niveles + Modo Infinito]
-    GC --> ST[StorageService: SharedPreferences]
-    GC --> PA[GameCanvas: CustomPainter]
-```
-
 ### Estructura de carpetas
 
 ```text
@@ -133,4 +118,10 @@ adb install build/app/outputs/flutter-apk/app-release.apk
 
 ## Video Demostrativo
 
-- **Video grabado en dispositivo físico Android (TECNO KL5):** [demo_neon_tilt.mp4](docs/video/demo_neon_tilt.mp4)
+
+
+
+
+- **Video grabado en dispositivo físico Android (TECNO KL5):**
+
+- https://github.com/user-attachments/assets/7b5f79f6-4a7a-4a97-9f26-61af2759f418
