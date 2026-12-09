@@ -119,18 +119,18 @@ adb install build/app/outputs/flutter-apk/app-release.apk
 
 ## Capturas de Pantalla
 
-| Menú Principal | Arena de Juego (Nivel 1) | Pulso EMP y Obstáculos |
+| Menú Principal | Arena de Juego (Nivel 1) | Pulso EMP y Campo Gravitatorio (Nivel 3) |
 | :---: | :---: | :---: |
-| *(Agregar captura: `docs/screenshots/menu.png`)* | *(Agregar captura: `docs/screenshots/gameplay.png`)* | *(Agregar captura: `docs/screenshots/emp.png`)* |
+| ![Menú Principal](docs/screenshots/menu.png) | ![Nivel 1](docs/screenshots/gameplay.png) | ![Pulso EMP](docs/screenshots/emp.png) |
 
 ---
 
 ## Archivo APK Funcional
 
-- **Descarga directa (APK):** *(Adjuntar `app-release.apk` en la sección Releases del repositorio o en `releases/neon_tilt_release.apk`)*
+- **Descarga directa del APK Release (Android):** [neon_tilt_release.apk](releases/neon_tilt_release.apk)
 
 ---
 
 ## Video Demostrativo
 
-- **Video en dispositivo móvil físico evidenciando acelerómetro y giroscopio:** *(Pegar aquí el enlace al video demostrativo)*
+- **Video grabado en dispositivo físico Android (TECNO KL5):** [demo_neon_tilt.mp4](docs/video/demo_neon_tilt.mp4)
